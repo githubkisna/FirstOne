@@ -1,24 +1,28 @@
-# My First GitHub Repository
+---
 
-Hello! My name is Kisna.
+# Markdown Practice
 
-I am learning GitHub from the
-beginning.
+## My Engineering Interests
 
-## About Me
+- Surveying
+- Structural Engineering
+- Hydropower
+- Transportation
 
-- Profession: Civil Engineer
-- Learning: GitHub
-- Platform: Android Mobile
+## My Learning Tasks
 
-## My Goal
+- [x] Create Repository
+- [x] Edit README
+- [ ] Learn Git Commands
 
-I want to learn GitHub step by step
-and use it for my engineering projects.
+## My Favorite Subject
 
-## Learning Progress
+**Surveying and Geomatics**
 
-- [x] Created my first repository
-- [ ] Learned Markdown
-- [ ] Learned Git commands
-- [ ] Created my first project
+## Useful Website
+
+[GitHub](https://github.com)
+
+## My First Command
+
+`git status`
